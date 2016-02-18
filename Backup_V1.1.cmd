@@ -1,6 +1,6 @@
 @ECHO OFF
-rem Sicherungsskript V1.0
-rem 20.09.2015
+rem Sicherungsskript V1.1
+rem 18.02.2015
 rem Marc Brändli
 
 set "datum=%date:~-4%%date:~-7,2%%date:~-10,2%" 
@@ -14,7 +14,7 @@ set Logfile="E:\Backup_Users\Logfiles\robocopy_log_%datum%_%zeit%.txt"
 
 echo Starte Sicherungsskript...
 
-robocopy %Quelle01% %Ziel01% /E /XO /XJD /XJF /R:1 /W:1 /NP /LOG:%Logfile%
+robocopy %Quelle01% %Ziel01% /E /XA:SH /XD AppData /XJ /R:5 /W:15 /MT:32 /NP /ETA /LOG:%Logfile%
 
 echo.
 echo Sicherung abgeschlossen. Ohne Eingabe wird der PC in 5 Min Heruntergefahren.

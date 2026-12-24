@@ -1,0 +1,81 @@
+﻿DATEN ZURÜCKHOLEN – ANLEITUNG
+=============================
+
+Die Sicherung ist eine ganz normale Kopie der eigenen Ordner
+(Desktop, Dokumente, Bilder, Downloads, Musik, Videos).
+Man kann sie öffnen wie einen USB-Stick.
+
+
+SICHERN
+-------
+1. Alle Programme schließen, vor allem Outlook.
+   Backup-Festplatte einstecken und 10 Sekunden warten.
+   Laptop: ans Stromnetz anschließen und nicht zuklappen.
+2. Auf dem Desktop "Datensicherung" doppelklicken.
+3. Warten, bis das Fenster GRÜN wird und "FERTIG" anzeigt.
+4. Festplatte abziehen, wenn das Fenster es erlaubt.
+
+   Wird das Fenster ROT: die Meldung lesen, alle Programme schließen
+   und nochmals sichern. Bleibt es rot, Hilfe holen.
+
+   Schaltet sich der Computer nach dem Sichern selbst aus, die
+   Festplatte erst abziehen, wenn er ganz aus ist. Mit der Taste A
+   lässt sich das Ausschalten abbrechen.
+
+   Empfehlung: einmal im Monat sichern, zum Beispiel immer am 1.
+
+
+EINZELNE DATEI ODER ORDNER ZURÜCKHOLEN
+--------------------------------------
+1. Backup-Festplatte einstecken.
+2. Explorer öffnen (gelbes Ordnersymbol unten in der Taskleiste).
+3. Links auf "Dieser PC" klicken, dann die Backup-Festplatte öffnen.
+4. Ordner "Datensicherung" öffnen, dann den Ordner mit dem eigenen Namen.
+5. Dort liegen die gleichen Ordner wie auf dem Computer,
+   aber mit englischen Namen:
+
+      Desktop    = Desktop
+      Documents  = Dokumente
+      Pictures   = Bilder
+      Downloads  = Downloads
+      Music      = Musik
+      Videos     = Videos
+
+   Fehlt dort etwas, im Ordner "OneDrive" nachsehen.
+
+6. Die gewünschte Datei suchen, mit der RECHTEN Maustaste
+   anklicken und "Kopieren" wählen.
+7. Auf dem Computer den Zielordner öffnen (z. B. Dokumente),
+   mit der rechten Maustaste in eine freie Stelle klicken
+   und "Einfügen" wählen.
+8. Festplatte wieder abziehen.
+
+   WICHTIG: Immer KOPIEREN, nie verschieben oder auf der
+   Festplatte löschen. So bleibt die Sicherung erhalten.
+
+
+ALLES AUF EINEN NEUEN COMPUTER ZURÜCKHOLEN
+------------------------------------------
+Wie oben, aber ganze Ordner-Inhalte kopieren:
+Inhalt von "Documents" in "Dokumente" einfügen,
+Inhalt von "Pictures" in "Bilder" einfügen, usw.
+Bei Unsicherheit lieber zuerst Hilfe holen.
+
+
+OUTLOOK UND LESEZEICHEN
+-----------------------
+Sie liegen im Ordner "_Outlook und Browser", Outlook-Daten zum
+Teil auch in "Documents" unter "Outlook-Dateien".
+Zum Zurückholen bitte Hilfe holen.
+
+
+GUT ZU WISSEN
+-------------
+- Passwörter sind in der Sicherung nicht enthalten.
+- Im Ordner "Datensicherung" steht in der Datei
+  "letzte-sicherung.txt", wann zuletzt gesichert wurde.
+- Auf dem Computer gelöschte Dateien bleiben in der Sicherung erhalten.
+- Geänderte Dateien werden bei der nächsten Sicherung überschrieben.
+  Ältere Versionen gibt es nicht.
+- Die Festplatte nur zum Sichern einstecken und danach wieder abziehen.
+  So ist sie vor Viren und Stromschäden geschützt.
